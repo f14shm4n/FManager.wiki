@@ -4,7 +4,7 @@ This page describe configuration of this app.
 
 | Property | Type | Required | Description |
 |----------|------|----------|-------------|
-| rootFolder | string | Yes | The user can not access the directories higher than this. |
+| rootFolder | string | Yes | Initial folder path. |
 | actionRequest | string | Yes | The url to the main ajax action handler on the server side. |
 | uploadRequest | string | No | The url to the upload handler in the server side. |
 | xhrBeforeSend | function(XMLHttpRequest) | No | The function which will be invoked before the ajax request sends. |
