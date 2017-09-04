@@ -6,6 +6,6 @@
 
 ## How to use 
 
-* [Configuration]()
+* [[Configuration|Configuration]]
 
 * [Ajax Requests]()
