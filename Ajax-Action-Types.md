@@ -1,7 +1,5 @@
 ### Action Types
 
-Action types table.
-
 | Action type | Description |
 |---|---|
 | struct | Retrieves data about file system. |
