@@ -26,16 +26,7 @@ Look like `localhost/file/manager/action` (POST) and with request data:
 }
 ```
 
-All possible values of **type**s will be indicated in the corresponding sections and the following table ([AjaxActionTypes]()):
-
-| Action type | Description |
-|---|---|
-| struct | Retrieves data about file system. |
-| delete | Delete selected objects. |
-| rename | Rename selected object. |
-| move | Move selected objects. |
-| copy | Copy selected objects. |
-| create_folder| Create folder. |
+All possible values of **type**s will be indicated in the corresponding sections ([[AjaxActionTypes|Ajax Action Types]]).
 
 For all action requests, the following rules apply:
 
