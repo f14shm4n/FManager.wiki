@@ -1,6 +1,8 @@
 # Ajax Requests
 
-The following requests this application sends. (See [Actions](#actions) section to read common info about actions.)
+See [Actions](#actions) section to read common info about actions.
+
+The following requests this application sends:
 
 * [LoadFileSystemInfo](#loadfilesysteminfo)
 
