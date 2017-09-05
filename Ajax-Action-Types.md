@@ -1,4 +1,4 @@
-# Action Types
+### Action Types
 
 Action types table.
 
