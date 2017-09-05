@@ -49,18 +49,8 @@ This action performs an ajax request to retrieve data about the file system in t
 
 Action type: **struct**
 
-What are sends:
+What are sends -> [FileSystemRequestData]().
 
-| Property | Type | Requierd | Value | Description |
-|----------|------|----------|-------|-------------|
-| type | string | Yes | `struct` | Action type. |
-| path | string | Yes | Dynamic value. | Folder path to view. |
-
-What are expects:
-
-| Property | Type | Requierd | Value | Description |
-|----------|------|----------|-------|-------------|
-| isError | bool | Yes | true or false | Indicates whether the request was successful or not. |
-| message | string | Yes | Dynamic value. | Folder path to view. |
+What are expects -> [ResponseData with FileStructDataObject](https://github.com/f14shm4n/FManager/wiki/Ajax-Responses#filestructdataobject).
 
 ## Upload Request
