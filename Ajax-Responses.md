@@ -1,6 +1,10 @@
-# Ajax Responses
+# Intro
 
-This page describe ajax response data which can be used by this app.
+This page describe the ajax response data which used by this app.
+
+## How to read
+
+[ResponseData](#responsedata) -> [DataObjects](#dataobjects) -> others -> [Samples](#samples)
 
 ## ResponseData
 
@@ -52,3 +56,7 @@ This is data object class for ajax action - [RenameObjects](https://github.com/f
 | Property | Type | Required | Description |
 |----------|------|----------|-------------|
 | renames | [RenameFileInfo[]]() | Yes | Contains all renamed objects. |
+
+## Samples
+
+----
