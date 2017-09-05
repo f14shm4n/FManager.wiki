@@ -45,27 +45,22 @@ For all action requests, the following rules apply:
 
 ### LoadFileSystemInfo
 
-This action performs an ayax request to retrieve data about the file system in the specified folder.
+This action performs an ajax request to retrieve data about the file system in the specified folder.
 
-| Action | RequestData | ResponseData |
-|---|---|---|
-| struct | [FileSystemRequestData]() | [ResponseData]() |
+Action type: **struct**
 
-Sends the following data:
+What are sends:
 
-```
-{
-   "type" : "struct",
-   "path" : "/directory/path"
-}
-```
+| Property | Type | Requierd | Value | Description |
+|----------|------|----------|-------|-------------|
+| type | string | Yes | `struct` | Action type. |
+| path | string | Yes | Dynamic value. | Folder path to view. |
 
-Expects the following json data: 
+What are expects:
 
-```
-{
-
-}
-```
+| Property | Type | Requierd | Value | Description |
+|----------|------|----------|-------|-------------|
+| isError | bool | Yes | true or false | Indicates whether the request was successful or not. |
+| message | string | Yes | Dynamic value. | Folder path to view. |
 
 ## Upload Request
