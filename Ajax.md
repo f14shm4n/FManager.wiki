@@ -1,6 +1,6 @@
 # Ajax Requests
 
-The following requests can send this application.
+The following requests this application sends.
 
 * [Actions](#actions)
 
