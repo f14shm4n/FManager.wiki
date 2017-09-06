@@ -2,7 +2,7 @@
 
 This is the a file manager\selector app.
 
-All supported features you can found [here]().
+All supported features you can found [[here|App Features]]
 
 ## Requirements
 
