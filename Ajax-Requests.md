@@ -1,4 +1,4 @@
-# Ajax Requests
+# What the application sends
 
 See [Actions](#actions) section to read common info about actions.
 
