@@ -1,44 +1,64 @@
 # What the application sends
 
-See [Actions](#actions) section to read common info about actions.
+First off all you need to know next.
 
-The following requests this application sends:
+The Application contains two ajax request:
 
-* [LoadFileSystemInfo](#loadfilesysteminfo)
+* [Action request](#action-request)
 
-* [RenameObjects](#renameobjects)
+* [Upload file request](#upload-file-request)
 
-* [DeleteObjects](#deleteobjects)
+## Action request
 
-* [MoveObjects](#moveobjects)
+The Action request include several [[action types|Ajax Action Types]].
 
-* [Upload](#upload)
+This property [[Configuration.actionRequest|Configuration]] keeps url to the server action handler.
 
-## Actions
+The Action request have following struct:
 
-All following actions are sending to the one web-api address, with different **type-parameter** in the json request data.
+| Property | Description |
+|----------|-------------|
+| type | This is an action identifier. All the action identifiers you can find [[here.|Ajax Action Types]] |
+| type dependent properties | Properties that depend on what type of action is specified. |
 
-Look like `localhost/file/manager/action` (POST) and with request data:
+In general, ajax request data look like this [json]:
+
 ```
 {
    "type": "struct" // <- this is 'type' parameter which determines what action to execute on the server
-   ... : other data
+   ... : other data // <-  this is type dependent properties
 }
 ```
 
-All possible values of **type**s will be indicated in the corresponding sections ([[AjaxActionTypes|Ajax Action Types]]).
-
-For all action requests, the following rules apply:
+Base ajax settings for action request:
 
 | RequestType | ContentType | DataType | 
 |---|---|---|
 | POST| application/json charset=utf-8 | json |
 
-### LoadFileSystemInfo
+Let's go through specific types of actions:
+
+* [Load info about file system](#load-info-about-file-system)
+
+### Load info about file system
 
 This action performs an ajax request to retrieve data about the file system in the specified folder.
 
-Action type: **struct**
+The Action struct:
+
+| Property | Value | Description |
+|----------|-------|-------------|
+| type | struct | See above. |
+| path | /folder/path/to/view | The path to the folder on the server which you want to explore. |
+
+Json: 
+
+```
+{
+   "type": "struct"
+   "path": "/images"
+}
+```
 
 What are sends -> [FileSystemRequestData]().
 
