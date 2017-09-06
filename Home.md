@@ -2,13 +2,11 @@
 
 This is the a file manager\selector app.
 
-Source lang: [Typescript](https://www.typescriptlang.org/)
-
-CSS lang: [SASS](http://sass-lang.com/)
-
-Dev tool: [Visual Studio Code](https://code.visualstudio.com/)
+All supported features you can found [here]().
 
 ## Requirements
+
+The following packages are required.
 
 | Package | Version | How to get |
 |---------|---|------------------|
@@ -19,7 +17,7 @@ Dev tool: [Visual Studio Code](https://code.visualstudio.com/)
 
 1. Download zip or install from nmp|bower this app.
 
-2. Create html file with the following content:
+2. Create **html** file with the following content (_note: this is only a sample_):
 
 ```
 <!DOCTYPE html>
@@ -27,12 +25,12 @@ Dev tool: [Visual Studio Code](https://code.visualstudio.com/)
 
 <head>
     <meta charset="utf-8">
-    <!-- File manager styles -->
+    <!-- Add f14-fmanager styles -->
     <link rel="stylesheet" href="f14-fmanager/dist/css/styles.css" />
 
-    <!-- Jquery here -->
+    <!-- Add Jquery here -->
     <script src="libs/jquery/jquery.js"></script>
-    <!-- f14-l10n here -->
+    <!-- Add f14-l10n here -->
     <script src="libs/f14-l10n/dist/app.js"></script>
 
     <!-- Add file manager app after jquery and l10n -->
@@ -41,7 +39,7 @@ Dev tool: [Visual Studio Code](https://code.visualstudio.com/)
 
 <body>
     <script type="text/javascript">
-        // Setup file manager
+        // Create configuration. See: https://github.com/f14shm4n/FManager/wiki/Configuration
         var settings = {
             DEBUG: true,
             rootFolder: 'C:',
@@ -65,8 +63,22 @@ Dev tool: [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to use 
 
-Describes the app config, ajax requests, response data and etc.
+This section can be divided into several steps:
 
-* [[Configuration|Configuration]]
+1. Setting up the [[Configuration|Configuration]]
 
-* [[Ajax|Ajax]]
+2. Learn what the application sends, see [[Ajax Requests|Ajax Requests]]
+
+3. Learn what the application expects from the server, see [[Ajax Responses|Ajax Responses]]
+
+## For dev
+
+Project features.
+
+| Feature | Description |
+|---------|-------------|
+| Code | [Typescript](https://www.typescriptlang.org/) |
+| CSS | [SASS](http://sass-lang.com/) |
+| Dev tool | [Visual Studio Code](https://code.visualstudio.com/) |
+
+**Warning:** _This project contains the npm **package.json** file where you can found packages in dependency  section, **but not all packages which I used in this project are listed there**._ 
