@@ -40,6 +40,16 @@ Let's go through specific types of actions:
 
 * [Load info about file system](#load-info-about-file-system)
 
+* [Delete files](#delete-files)
+
+* [Rename files](#rename-files)
+
+* [Copy files](#copy-files)
+
+* [Move files](#move-files)
+
+* [Create folder](#create-folder)
+
 ### Load info about file system
 
 This action performs an ajax request to retrieve data about the file system in the specified folder.
@@ -49,7 +59,7 @@ The Action struct:
 | Property | Value | Description |
 |----------|-------|-------------|
 | type | struct | See above. |
-| path | /folder/path/to/view | The path to the folder on the server which you want to explore. |
+| path | /folder/path | The path to the folder on the server which you want to explore. |
 
 Json: 
 
@@ -60,8 +70,76 @@ Json:
 }
 ```
 
-What are sends -> [FileSystemRequestData]().
+### Delete files
 
-What are expects -> [ResponseData with FileStructDataObject](https://github.com/f14shm4n/FManager/wiki/Ajax-Responses#filestructdataobject).
+This action performs an ajax request to delete selected files or folders.
+
+The Action struct:
+
+| Property | Value | Description |
+|----------|-------|-------------|
+| type | delete | See above. |
+| path | /folder/path | The path to the folder on the server which contains file or folders what you want to delete. |
+| targets | [TargetInfo]() array | The array with file and folder names to delete. |
+
+Json: 
+
+```
+{
+   "type": "delete"
+   "path": "/images/01092017"
+   "targets": [
+        { 
+           "name": "img03232.jpg",
+           "isFile": true
+        },
+        { 
+           "name": "img33123.jpg",
+           "isFile": true
+        },
+        { 
+           "name": "tmp",
+           "isFile": false
+        }
+        ...
+   ]
+}
+```
+
+### Rename files
+
+This action performs an ajax request to rename selected files or folders.
+
+The Action struct:
+
+| Property | Value | Description |
+|----------|-------|-------------|
+| type | delete | See above. |
+| path | /folder/path | The path to the folder on the server which contains file or folders what you want to delete. |
+| targets | [TargetInfo]() array | The array with file and folder names to delete. |
+
+Json: 
+
+```
+{
+   "type": "delete"
+   "path": "/images/01092017"
+   "targets": [
+        { 
+           "name": "img03232.jpg",
+           "isFile": true
+        },
+        { 
+           "name": "img33123.jpg",
+           "isFile": true
+        },
+        { 
+           "name": "tmp",
+           "isFile": false
+        }
+        ...
+   ]
+}
+```
 
 ## Upload Request
