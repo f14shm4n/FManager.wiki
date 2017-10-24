@@ -8,10 +8,10 @@ All supported features you can found [[here|App Features]]
 
 The following packages are required.
 
-| Package | Version | How to get |
-|---------|---|------------------|
-| jquery | 1.9+ | At your discretion. From CDN, nmp, bower, etc... |
-| f14-l10n | 1.0.0 | TODO |
+| Package | Version |
+|---------|---|
+| [jquery](https://jquery.com/) | 1.9+ |
+| [f14-l10n](https://github.com/f14shm4n/f14.l10n-ts) | 1.0.0 |
 
 ## Installing:
 
